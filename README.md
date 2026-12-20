@@ -58,6 +58,20 @@ python download_models.py
 
 ## Exécution
 
+### Option A — Présentation interactive dans Jupyter Notebook (recommandé à l’oral)
+
+```powershell
+# Installer Jupyter (une seule fois si nécessaire)
+pip install jupyter
+
+# Ouvrir le notebook déjà exécuté avec tous les graphiques intégrés
+jupyter notebook presentation_opencv_sdsi.ipynb
+```
+
+Vous pouvez aussi l’ouvrir directement dans **VS Code** (extension *Jupyter*).
+
+### Option B — Exécution par script Python
+
 ```powershell
 # Traitement de toutes les images et sauvegarde dans results/
 python main.py
